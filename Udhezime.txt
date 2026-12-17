@@ -1,0 +1,42 @@
+BFS DHE DFS ‒ PËRSHKIMI I GRAFEVE
+
+Si ta hapësh programin
+
+Kërkohet Java 17 ose një version më i ri me ndërfaqe grafike.
+
+• Në Ubuntu, kliko me të djathtën mbi Hap_BFS_DFS.sh dhe zgjidh
+  “Run as a Program”. Mbaje këtë skedar në të njëjtën dosje me BFS_DFS.jar.
+• Nëse kompjuteri i hap skedarët JAR me Java, kliko dy herë mbi BFS_DFS.jar.
+• Në VS Code, hap dosjen e projektit dhe zgjidh “Run Java” te GraphTraversal.java.
+  Pas ndryshimeve në kod, përdor këtë mënyrë për të provuar versionin e ri.
+  Skedari JAR përmban versionin e paketuar.
+
+Si ta ndjekësh një përshkim
+
+1. Zgjidh BFS ose DFS, pastaj kulmin e nisjes dhe cakun. Fillimisht shfaqet
+   rezultati i plotë. Përshkimi vazhdon derisa vizitohen të gjitha kulmet
+   e arritshme nga nisja. Caku përcakton cilën rrugë shfaq programi.
+2. Shtyp “Luaj” për animacionin dhe “Pauzë” për ta ndalur. Me shigjetat
+   ec nga një hap përpara ose prapa. Mund të lëvizësh edhe treguesin e hapave.
+   Shigjeta rrethore të kthen te hapi 0. Shpejtësitë janë 0,5×, 1× dhe 2×.
+3. Ngjyra vjollcë tregon rrugën e gjetur, e gjelbra kulmet e vizituara
+   dhe portokallia hapin aktiv. Kulmet e bardha ende nuk janë vizituar.
+4. Te “Krahasimi” shihen të dy algoritmet për të njëjtën nisje dhe të njëjtin cak.
+
+Shembulli i punimit
+
+Nisu nga 0 dhe zgjidh 5 si cak. BFS përdor një radhë dhe viziton kulmet sipas
+niveleve. Rruga më e shkurtër është 0 → 2 → 5, me 2 brinjë.
+DFS përdor një stivë dhe ndjek degën 0 → 1 → 3 → 5, me 3 brinjë.
+Te DFS shfaqen edhe hapat e kthimit prapa.
+
+Rendi i vizitës përmban çdo kulm të vizituar një herë. Rruga ndërtohet duke
+ndjekur prindërit nga caku te nisja dhe duke e përmbysur këtë varg.
+Provo cakun 6 nga 0. Kulmi 6 është i izoluar, ndaj nuk ka rrugë deri tek ai.
+
+Eksperimentet
+
+Hap “Eksperimentet” për testet e punimit dhe matjet në tetë grafe.
+“Përsërit testet” i kryen matjet nga e para. Çdo brinjë lexohet nga të dy
+skajet, prandaj në këto grafe të lidhura numri i inspektimeve është 2 × E.
+Rezultatet.txt ruan vlerat origjinale të punimit për krahasim.
