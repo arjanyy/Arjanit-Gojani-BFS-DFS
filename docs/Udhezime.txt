@@ -4,10 +4,10 @@ Si ta hapësh programin
 
 Kërkohet Java 17 ose një version më i ri me ndërfaqe grafike.
 
-• Në Ubuntu, kliko me të djathtën mbi Hap_BFS_DFS.sh dhe zgjidh
+• Në dosjen app në Ubuntu, kliko me të djathtën mbi Hap_BFS_DFS.sh dhe zgjidh
   “Run as a Program”. Mbaje këtë skedar në të njëjtën dosje me BFS_DFS.jar.
 • Nëse kompjuteri i hap skedarët JAR me Java, kliko dy herë mbi BFS_DFS.jar.
-• Në VS Code, hap dosjen e projektit dhe zgjidh “Run Java” te GraphTraversal.java.
+• Në VS Code, hap dosjen e projektit dhe zgjidh “Run Java” te src/GraphTraversal.java.
   Pas ndryshimeve në kod, përdor këtë mënyrë për të provuar versionin e ri.
   Skedari JAR përmban versionin e paketuar.
 
